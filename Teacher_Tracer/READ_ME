@@ -1,0 +1,9 @@
+//HOW TO RUN PYTHON CODE 
+
+1. OPEN VS_CODE
+2. Ctrl + ` or Click terminal at the top of the VS_CODE scree 
+
+--INSTALL (JUST COPY & PASTER)
+.\.venv\Scripts\python.exe -m pip install pyserial requests
+--TO RUN
+.\.venv\Scripts\python.exe .\teacher_location_bridge.py
